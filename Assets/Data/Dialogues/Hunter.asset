@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 530d032c71ea1c74c9f6e76e1b5e4a41, type: 3}
+  m_Name: Hunter
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  speakerName: Hunter
+  lines:
+  - Traveler, our forests have gone feral.
+  - Bears have killed three of my men this season alone. The spiders have spun webs
+    across every trail. And the snakes... they're everywhere.
+  - If you're half the warrior you look, I'd ask a favour. Clear them out for us.
+  - Kill five bears, ten spiders, and ten snakes. Give our hunters their woods back.
+  - Return to me when it's done. I'll see you're rewarded.
+  questToGive: {fileID: 11400000, guid: e81f4051f0349f94d8dad8bc6cc5fde6, type: 2}

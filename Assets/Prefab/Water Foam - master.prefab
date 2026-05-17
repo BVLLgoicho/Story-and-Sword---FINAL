@@ -1,0 +1,2798 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5805077842084507692
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7767289127592504763}
+  m_Layer: 0
+  m_Name: Water Foam - master
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7767289127592504763
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5805077842084507692}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 29.92441, y: -16.41525, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2008697858152838810}
+  - {fileID: 4621625815809013}
+  - {fileID: 5154288274852677262}
+  - {fileID: 6633825869780708349}
+  - {fileID: 2276028640594623637}
+  - {fileID: 4787713553605953358}
+  - {fileID: 4427213252849981682}
+  - {fileID: 5433945727100171631}
+  - {fileID: 4821018122910995316}
+  - {fileID: 6768213461991441717}
+  - {fileID: 205183301221988702}
+  - {fileID: 7283520861890719674}
+  - {fileID: 5892889866174940241}
+  - {fileID: 126927127808895251}
+  - {fileID: 8149250421784903624}
+  - {fileID: 6147184081612592371}
+  - {fileID: 7807643078005755549}
+  - {fileID: 3052364251232278283}
+  - {fileID: 4210441432334092664}
+  - {fileID: 5328955782240096788}
+  - {fileID: 4804825908028054898}
+  - {fileID: 7447608236919183700}
+  - {fileID: 846904907367060323}
+  - {fileID: 5752678281980171102}
+  - {fileID: 7993596461580316278}
+  - {fileID: 7080334840430848721}
+  - {fileID: 8376326747634623361}
+  - {fileID: 2954832138577649373}
+  - {fileID: 8375148896049595779}
+  - {fileID: 5555697794585206879}
+  - {fileID: 1652003096491233713}
+  - {fileID: 474119518825692935}
+  - {fileID: 120326761386998898}
+  - {fileID: 3160999803132659083}
+  - {fileID: 6417602654278394561}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &76517061444661648
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.290001
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.5999985
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &7807643078005755549 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 76517061444661648}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &268932292136145275
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (27)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.7299995
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.040001
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &7993596461580316278 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 268932292136145275}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &594974869051723959
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9622339
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.5068
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.5600014
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &7283520861890719674 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 594974869051723959}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &724725379502122585
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.18559074
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6647491
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &7447608236919183700 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 724725379502122585}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1087587259916195292
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (28)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.79
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.83
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &7080334840430848721 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 1087587259916195292}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1831616033277156492
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (31)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.67
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &8376326747634623361 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 1831616033277156492}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1832688331200330382
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (33)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.7955904
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.374749
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &8375148896049595779 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 1832688331200330382}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2036315097932529861
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.4100018
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.619997
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &8149250421784903624 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 2036315097932529861}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2327314730140852050
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (34)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.7355905
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.5847497
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &5555697794585206879 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 2327314730140852050}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2486017457701006419
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.6144104
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.5947495
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &5752678281980171102 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 2486017457701006419}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2639607267788795161
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.6244087
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6747494
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &5328955782240096788 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 2639607267788795161}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2755293705223457378
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9622339
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.0214
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6200027
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &5433945727100171631 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 2755293705223457378}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3085581743784622467
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.0244102
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6247501
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &5154288274852677262 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 3085581743784622467}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3397092647817050179
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.63
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &4787713553605953358 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 3397092647817050179}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3436870692290489465
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9622339
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.2082
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.5900021
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &4821018122910995316 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 3436870692290489465}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3457548914069299839
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.384409
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6447487
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &4804825908028054898 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 3457548914069299839}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3510559857973148216
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9622339
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.8454
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &6768213461991441717 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 3510559857973148216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3550402918675584240
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.4944096
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.614748
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &6633825869780708349 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 3550402918675584240}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3772435679303589324
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &6417602654278394561 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 3772435679303589324}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4042731106113170430
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.170002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6499977
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &6147184081612592371 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 4042731106113170430}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4364627694489647964
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.6400013
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6599998
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &5892889866174940241 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 4364627694489647964}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4923606417785250256
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (32)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.7700005
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &2954832138577649373 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 4923606417785250256}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5083338355353401990
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &3160999803132659083 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 5083338355353401990}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5118808005495056390
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.9044094
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.614748
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &3052364251232278283 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 5118808005495056390}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5775051924348741631
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9622339
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.5900029
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &4427213252849981682 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 5775051924348741631}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6285894726807991925
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.1444092
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6447487
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &4210441432334092664 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 6285894726807991925}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7391896111073356910
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.945591
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6947498
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &846904907367060323 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 7391896111073356910}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7764747745207205898
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (30)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.755589
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.9547503
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &474119518825692935 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 7764747745207205898}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7824839783138498078
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.880001
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6299992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &126927127808895251 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 7824839783138498078}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7853988933486084991
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (25)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.67441
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.19525051
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &120326761386998898 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 7853988933486084991}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7873961791178491128
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.26441
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6547508
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &4621625815809013 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 7873961791178491128}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8038205154607351379
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9622339
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.6586
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6100006
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &205183301221988702 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 8038205154607351379}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8269618416549725080
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.7344093
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6447487
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &2276028640594623637 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 8269618416549725080}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8553973762158086551
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.85441
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.6247501
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &2008697858152838810 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 8553973762158086551}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8915048977599884988
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7767289127592504763}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_Name
+      value: Water Foam (29)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SortingOrder
+      value: -15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3626916397498700004, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8992
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9928
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.815589
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.7447505
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+--- !u!4 &1652003096491233713 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: fc2c81997516042428b56fb290fcd0fd, type: 3}
+  m_PrefabInstance: {fileID: 8915048977599884988}
+  m_PrefabAsset: {fileID: 0}

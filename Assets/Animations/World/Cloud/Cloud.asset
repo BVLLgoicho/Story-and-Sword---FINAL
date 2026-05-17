@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Cloud
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: -6078314371487294144, guid: 0adcf53ddf9845b46a10a64462a5051a, type: 3}
+  - {fileID: -9221077600998147939, guid: 2f8d893665872324b9d3680e89ce8301, type: 3}
+  - {fileID: 3113835655668751902, guid: f2a1bcc0e30994848ad1ffbc5d636471, type: 3}
+  - {fileID: 1721140002169589394, guid: 67d08b4c57dbe7744ade625de5e6fcc9, type: 3}
+  - {fileID: 3113835655668751902, guid: f2a1bcc0e30994848ad1ffbc5d636471, type: 3}
+  - {fileID: -9221077600998147939, guid: 2f8d893665872324b9d3680e89ce8301, type: 3}
+  - {fileID: -6078314371487294144, guid: 0adcf53ddf9845b46a10a64462a5051a, type: 3}
+  - {fileID: -4948932673465465217, guid: 260736a260348ad40a6a4a77dc2d66c1, type: 3}
+  - {fileID: 904350485016602224, guid: 3f5e2d743a214834db6422cd66fffe48, type: 3}
+  - {fileID: 7578670132928115929, guid: 94effe297a27c284da05c80652a19e25, type: 3}
+  - {fileID: 904350485016602224, guid: 3f5e2d743a214834db6422cd66fffe48, type: 3}
+  - {fileID: -4948932673465465217, guid: 260736a260348ad40a6a4a77dc2d66c1, type: 3}
+  - {fileID: -6078314371487294144, guid: 0adcf53ddf9845b46a10a64462a5051a, type: 3}
+  m_MinSpeed: 5
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

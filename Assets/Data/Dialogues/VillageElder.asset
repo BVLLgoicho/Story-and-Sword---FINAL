@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 530d032c71ea1c74c9f6e76e1b5e4a41, type: 3}
+  m_Name: VillageElder
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  speakerName: Village Elder
+  lines:
+  - Traveler! Thank the gods you've come.
+  - The cave to the north has become a goblin stronghold. Torch-wielders burn our
+    fields, casters curse our livestock, spearmen threaten anyone who comes near.
+  - We have lost good people already. I fear it is only a matter of time before they
+    march on the village itself.
+  - "I beg you \u2014 clear out the cave. Ten of each: the torch-wielders, their
+    casters, and the spearmen."
+  - Return to me when it is done. You will be well rewarded.
+  questToGive: {fileID: 11400000, guid: 97aec1fa772a34d4a831a92726070f2c, type: 2}

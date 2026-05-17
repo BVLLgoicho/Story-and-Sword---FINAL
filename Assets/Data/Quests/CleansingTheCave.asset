@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ef47cf1ba611ff409b4800aac7a780f, type: 3}
+  m_Name: CleansingTheCave
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questName: Cleansing the Cave
+  description: Drive the goblin warband out of the cave to the north.
+  objectives:
+  - label: Torch Goblins
+    targetEntityIds:
+    - TorchGoblin
+    requiredKills: 10
+  - label: Caster Goblins
+    targetEntityIds:
+    - Shaman
+    requiredKills: 10
+  - label: Goblin Spearmen
+    targetEntityIds:
+    - SpearGoblin
+    requiredKills: 10

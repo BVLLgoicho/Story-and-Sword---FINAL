@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Cave Eyes
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: 1855739367, guid: fd8dd266b589ef7489789b5e0ad3e59b, type: 3}
+  - {fileID: 613952976, guid: fd8dd266b589ef7489789b5e0ad3e59b, type: 3}
+  - {fileID: 1410396452, guid: fd8dd266b589ef7489789b5e0ad3e59b, type: 3}
+  - {fileID: 2019603761, guid: fd8dd266b589ef7489789b5e0ad3e59b, type: 3}
+  - {fileID: 2103826388, guid: fd8dd266b589ef7489789b5e0ad3e59b, type: 3}
+  - {fileID: -1079061468, guid: fd8dd266b589ef7489789b5e0ad3e59b, type: 3}
+  - {fileID: 907775702, guid: fd8dd266b589ef7489789b5e0ad3e59b, type: 3}
+  - {fileID: 12305068, guid: fd8dd266b589ef7489789b5e0ad3e59b, type: 3}
+  m_MinSpeed: 8
+  m_MaxSpeed: 8
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

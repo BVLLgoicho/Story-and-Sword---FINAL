@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 530d032c71ea1c74c9f6e76e1b5e4a41, type: 3}
+  m_Name: Q2_Give
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  speakerName: Village Elder
+  lines:
+  - You've done well, traveler. But our troubles are not over.
+  - The cave to the north has become a goblin stronghold. Torch-wielders, cursed
+    casters, and armoured spearmen.
+  - They grow bolder every day. Soon they will march on us.
+  - "Drive them out. Ten of each \u2014 the torch-wielders, the casters, the spearmen."
+  - I am counting on you.
+  questToGive: {fileID: 11400000, guid: 97aec1fa772a34d4a831a92726070f2c, type: 2}
