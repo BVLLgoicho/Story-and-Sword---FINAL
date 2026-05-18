@@ -64,7 +64,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 31.076, y: 12.058, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4188010846745798331}
@@ -227,7 +227,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ec0783d13f00fe45be39c1b71b3e149, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
-  maxHealth: 100
+  maxHealth: 75
   currentHealth: 0
   hitFlashColor: {r: 1, g: 0, b: 0, a: 1}
   hitFlashDuration: 0.12
@@ -266,7 +266,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 32768
   player: {fileID: 0}
-  attackSwingSound: {fileID: 0}
+  attackSwingSound: {fileID: 8300000, guid: 0a0b4ea4e067ac34dadc3c3a41a70dcb, type: 3}
   attackHitSound: {fileID: 0}
   anim: {fileID: 5648911980461910020}
   spriteRenderer: {fileID: 5929361877118967627}

@@ -18,6 +18,6 @@ MonoBehaviour:
   - Bears have mauled our farmers, spiders have taken the trails, and snakes lurk
     everywhere. Our people can barely leave the village.
   - I need someone strong enough to thin their numbers.
-  - Kill five bears, ten spiders, and ten snakes. Give our people back their freedom.
+  - Kill five bears, five spiders, and five snakes. Give our people back their freedom.
   - Return to me when it is done.
   questToGive: {fileID: 11400000, guid: e81f4051f0349f94d8dad8bc6cc5fde6, type: 2}

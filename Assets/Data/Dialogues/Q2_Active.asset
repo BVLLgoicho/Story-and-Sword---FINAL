@@ -15,6 +15,6 @@ MonoBehaviour:
   speakerName: Village Elder
   lines:
   - The cave is still overrun?
-  - Ten torch goblins, ten casters, ten spearmen. Nearly done, I hope.
+  - Five torch goblins, five casters, five spearmen. Nearly done, I hope.
   - Return to me when it is clear.
   questToGive: {fileID: 0}

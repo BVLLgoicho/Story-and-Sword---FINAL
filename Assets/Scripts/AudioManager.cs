@@ -7,6 +7,7 @@ public class AudioManager : MonoBehaviour
 
     [Header("Music")]
     public AudioClip backgroundMusic;
+    public bool loopMusic = true;
     [Range(0f, 1f)] public float musicVolume = 0.5f;
 
     [Header("SFX")]
@@ -20,7 +21,7 @@ public class AudioManager : MonoBehaviour
         if (Instance != null)
         {
             // AUDIO-1: pass this scene's music to the persistent singleton before destroying the duplicate
-            if (backgroundMusic != null) Instance.PlayMusic(backgroundMusic);
+            if (backgroundMusic != null) Instance.PlayMusic(backgroundMusic, loopMusic);
             Destroy(gameObject);
             return;
         }
@@ -31,7 +32,7 @@ public class AudioManager : MonoBehaviour
         musicSource = sources.Length > 0 ? sources[0] : gameObject.AddComponent<AudioSource>();
         sfxSource   = sources.Length > 1 ? sources[1] : gameObject.AddComponent<AudioSource>();
 
-        musicSource.loop = true;
+        musicSource.loop = loopMusic;
         musicSource.playOnAwake = false;
         sfxSource.loop = false;
         sfxSource.playOnAwake = false;
@@ -40,9 +41,10 @@ public class AudioManager : MonoBehaviour
             PlayMusic(backgroundMusic);
     }
 
-    public void PlayMusic(AudioClip clip)
+    public void PlayMusic(AudioClip clip, bool loop = true)
     {
         if (clip == null) return;
+        musicSource.loop = loop;
         musicSource.clip = clip;
         musicSource.volume = musicVolume;
         musicSource.Play();

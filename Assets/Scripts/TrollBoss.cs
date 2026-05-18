@@ -37,6 +37,7 @@ public class TrollBoss : MonoBehaviour
     [Header("Audio")]
     public AudioClip swingSound;
     public AudioClip hitSound;
+    public AudioSource aggroAudioSource;
 
     [Header("Animator")]
     public Animator anim;
@@ -100,6 +101,8 @@ public class TrollBoss : MonoBehaviour
         }
         if (player != null)
             playerCollider = player.GetComponent<Collider2D>();
+
+        aggroAudioSource?.Stop();
     }
 
     void FixedUpdate()
@@ -120,7 +123,11 @@ public class TrollBoss : MonoBehaviour
         if (player == null) return;
 
         float centerDist = Vector2.Distance(transform.position, player.position);
-        if (!playerSpotted && centerDist <= detectionRange) playerSpotted = true;
+        if (!playerSpotted && centerDist <= detectionRange)
+        {
+            playerSpotted = true;
+            aggroAudioSource?.Play();
+        }
         if (!playerSpotted) { DoIdle(); return; }
 
         float edgeDist = GetEdgeDistanceToPlayer();
@@ -262,10 +269,13 @@ public class TrollBoss : MonoBehaviour
     {
         state    = State.Dead;
         isActing = true;
+        StopAllCoroutines();
         rb.linearVelocity = Vector2.zero;
         if (myCollider != null) myCollider.enabled = false;
         health.SetInvulnerable(false);
+        anim?.SetBool(IS_ATTACKING, false);
         anim?.SetBool(IS_HEALING, false);
+        anim?.SetBool(IS_RECOVERING, false);
         anim?.SetBool(IS_DEAD, true);
         deathEffectObject?.SetActive(true);
     }

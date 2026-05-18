@@ -106,7 +106,7 @@ public class GameManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        if (scene.name == "Menu")
+        if (scene.name == "Menu" || scene.name == "Scene 3 (Victory)")
         {
             if (pauseMenuPanel != null) pauseMenuPanel.SetActive(false);
             if (gameHUDPanel != null) gameHUDPanel.SetActive(false);

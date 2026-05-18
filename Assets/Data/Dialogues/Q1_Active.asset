@@ -15,6 +15,6 @@ MonoBehaviour:
   speakerName: Village Elder
   lines:
   - You haven't finished yet?
-  - Five bears, ten spiders, ten snakes. The wilds won't cleanse themselves.
+  - Five bears, five spiders, five snakes. The wilds won't cleanse themselves.
   - Come back when the deed is done.
   questToGive: {fileID: 0}

@@ -64,7 +64,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 21.4, y: -27.18, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4582578968818935353}
@@ -282,7 +282,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 32768
   player: {fileID: 0}
-  attackSwingSound: {fileID: 0}
+  attackSwingSound: {fileID: 8300000, guid: cc4c2f7b98cb55d4286b5b6997dee8d5, type: 3}
   attackHitSound: {fileID: 0}
   anim: {fileID: 5247274987025068119}
   spriteRenderer: {fileID: 5782779680772821478}

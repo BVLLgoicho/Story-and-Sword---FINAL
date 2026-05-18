@@ -18,12 +18,12 @@ MonoBehaviour:
   - label: Torch Goblins
     targetEntityIds:
     - TorchGoblin
-    requiredKills: 10
+    requiredKills: 5
   - label: Caster Goblins
     targetEntityIds:
     - Shaman
-    requiredKills: 10
+    requiredKills: 5
   - label: Goblin Spearmen
     targetEntityIds:
     - SpearGoblin
-    requiredKills: 10
+    requiredKills: 5

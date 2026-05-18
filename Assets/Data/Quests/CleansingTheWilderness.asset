@@ -22,8 +22,8 @@ MonoBehaviour:
   - label: Spiders
     targetEntityIds:
     - Spider
-    requiredKills: 10
+    requiredKills: 5
   - label: Snakes
     targetEntityIds:
     - Snake
-    requiredKills: 10
+    requiredKills: 5

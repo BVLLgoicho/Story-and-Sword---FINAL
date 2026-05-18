@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using TMPro;
 
 public class DialogueManager : MonoBehaviour
@@ -87,7 +88,10 @@ public class DialogueManager : MonoBehaviour
         GameManager.Instance?.LockPlayerForDialogue(false);
         if (current.questToGive != null)
             QuestManager.Instance?.AcceptQuest(current.questToGive);
+        string sceneToLoad = current.loadSceneOnEnd;
         current = null;
+        if (!string.IsNullOrEmpty(sceneToLoad))
+            SceneManager.LoadScene(sceneToLoad);
     }
 
     public void ForceClose()

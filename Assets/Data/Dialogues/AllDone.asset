@@ -20,3 +20,4 @@ MonoBehaviour:
   - Words cannot repay what you have done for us.
   - You will always have a home here, hero. Always.
   questToGive: {fileID: 0}
+  loadSceneOnEnd: Scene 3 (Victory)

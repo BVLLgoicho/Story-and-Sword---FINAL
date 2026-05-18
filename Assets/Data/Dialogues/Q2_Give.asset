@@ -18,6 +18,6 @@ MonoBehaviour:
   - The cave to the north has become a goblin stronghold. Torch-wielders, cursed
     casters, and armoured spearmen.
   - They grow bolder every day. Soon they will march on us.
-  - "Drive them out. Ten of each \u2014 the torch-wielders, the casters, the spearmen."
+  - "Drive them out. Five of each \u2014 the torch-wielders, the casters, the spearmen."
   - I am counting on you.
   questToGive: {fileID: 11400000, guid: 97aec1fa772a34d4a831a92726070f2c, type: 2}
