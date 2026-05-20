@@ -58,6 +58,11 @@ public abstract class BaseEnemy : MonoBehaviour
     float patrolStuckTimer;
     Vector2 patrolPrevPosition;
 
+    Vector2 lastFramePosition;
+    Vector2 currentMoveDirection = Vector2.right;
+    int stuckFrameCount;
+    float stuckThreshold = 0.01f;
+
     protected virtual void Reset()
     {
         anim = GetComponent<Animator>();
@@ -253,12 +258,34 @@ public abstract class BaseEnemy : MonoBehaviour
             rb.linearVelocity = Vector2.zero;
             SetAnimSpeed(0f);
             FlipSprite(player.position.x - transform.position.x);
+            stuckFrameCount = 0;
             return;
         }
 
-        Vector2 dir = AxisAligned((Vector2)player.position - (Vector2)transform.position);
-        rb.linearVelocity = dir * moveSpeed;
-        FlipSprite(dir.x);
+        Vector2 toPlayer = (Vector2)player.position - (Vector2)transform.position;
+        Vector2 primaryDir = AxisAligned(toPlayer);
+        Vector2 secondaryDir = GetSecondaryDirection(primaryDir);
+
+        float distMoved = Vector2.Distance((Vector2)transform.position, lastFramePosition);
+
+        if (distMoved < stuckThreshold)
+        {
+            stuckFrameCount++;
+            if (stuckFrameCount >= 2)
+            {
+                currentMoveDirection = secondaryDir;
+                stuckFrameCount = 0;
+            }
+        }
+        else
+        {
+            currentMoveDirection = primaryDir;
+            stuckFrameCount = 0;
+        }
+
+        lastFramePosition = transform.position;
+        rb.linearVelocity = currentMoveDirection * moveSpeed;
+        FlipSprite(currentMoveDirection.x);
         SetAnimSpeed(rb.linearVelocity.magnitude);
     }
 
@@ -388,6 +415,15 @@ public abstract class BaseEnemy : MonoBehaviour
         return Mathf.Abs(d.x) >= Mathf.Abs(d.y)
             ? new Vector2(Mathf.Sign(d.x), 0)
             : new Vector2(0, Mathf.Sign(d.y));
+    }
+
+    protected Vector2 GetSecondaryDirection(Vector2 primaryDir)
+    {
+        Vector2 toPlayer = (Vector2)player.position - (Vector2)transform.position;
+        if (Mathf.Abs(primaryDir.x) > 0.5f)
+            return toPlayer.y > 0 ? Vector2.up : Vector2.down;
+        else
+            return toPlayer.x > 0 ? Vector2.right : Vector2.left;
     }
 
     void OnDrawGizmosSelected()

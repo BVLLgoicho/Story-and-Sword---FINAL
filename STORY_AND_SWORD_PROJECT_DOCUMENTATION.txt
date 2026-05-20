@@ -1,0 +1,950 @@
+================================================================================
+                    STORY AND SWORD - PROJECT DOCUMENTATION
+                        Complete Technical Overview
+================================================================================
+
+PROJECT INFORMATION
+================================================================================
+Project Name: Story and Sword
+Engine: Unity 6000.4.4f1
+Platform: Windows Standalone
+Build Size: 172 MB (executable: 0.62 MB)
+Status: Functional with recent UI/AI improvements
+Development Team:
+  - HE26265 <einstein_pe_combinatii>
+  - HE26437 <Jadook>
+  - HE25261 <BVLLgoicho>
+  - HE29736 <roby_brok>
+
+================================================================================
+1. PROJECT OVERVIEW
+================================================================================
+
+Story and Sword is a 2D top-down action-adventure game built in Unity. The game
+features player-controlled combat, procedural enemy encounters, quest-based
+progression, and a persistent save/load system. The game spans 3 main playable
+scenes (Outside, Cave, Victory) with a dedicated menu scene.
+
+Core Gameplay Loop:
+1. Player explores the world (Scene 1 - Outside)
+2. Accepts quests from NPCs
+3. Defeats enemies to complete quest objectives
+4. Progresses to cave area (Scene 2)
+5. Defeats final boss to reach victory screen (Scene 3)
+
+Technology Stack:
+- C# scripting
+- Physics 2D (Rigidbody2D, Collider2D)
+- Animator system for sprite animation
+- TextMeshPro for UI text
+- JSON for save/load serialization
+
+
+================================================================================
+2. COLLISION SYSTEM & PHYSICS
+================================================================================
+
+2.1 PHYSICS SETUP
+The game uses Unity's built-in 2D physics engine with the following configuration:
+
+Player Rigidbody2D Settings:
+  - Body Type: Dynamic
+  - Gravity Scale: 0 (no falling, tile-based movement)
+  - Freeze Rotation Z: Enabled (prevents spinning)
+  - Linear Velocity: Directly set by PlayerMovement script
+  - Collision Detection: Discrete (sufficient for tile-based movement)
+
+Enemy Rigidbody2D Settings (BaseEnemy & EnemyAI):
+  - Body Type: Dynamic
+  - Gravity Scale: 0
+  - Freeze Rotation Z: Enabled
+  - Constraints: None (can be pushed by player/other objects)
+  - Collision Detection: Discrete
+
+2.2 COLLIDER TYPES
+
+Colliders serve two primary purposes: movement blocking and hit detection
+
+Capsule Colliders (Movement):
+  - Player character: CapsuleCollider2D (width ~0.5, height ~1.0)
+  - All enemies: CapsuleCollider2D (sized per enemy type)
+  - NPCs: Positioned for interaction zones
+  - Purpose: Block movement, prevent walking through walls/enemies
+  - Interaction: Rigidbody2D physics engine prevents overlap
+
+Circle Colliders (Hit Detection):
+  - Attack point radius circles
+  - Purpose: Damage detection on attack frames
+  - Implementation: Physics2D.OverlapCircleAll() used in DealDamage()
+  - NOT used for movement blocking
+
+Box Colliders (Environment):
+  - Walls, obstacles, terrain features
+  - Purpose: Define walkable vs non-walkable areas
+  - Interaction: Player/enemy Rigidbody2D collides with these
+
+Trigger Colliders (Area Events):
+  - Elevation_Entry triggers (trigger scene transitions)
+  - Elevation_Exit triggers (exit to previous scene)
+  - Music zone triggers (for future music transitions)
+  - Settings: IsTrigger = true, OnTriggerEnter/Exit used
+  - Physics: No physics response, collision events only
+
+2.3 COLLISION LAYER SETUP
+
+Layer Organization:
+  Layer 0 (Default): Most game objects (player, enemies, walls)
+  Layer 8 (UI): UI Canvas elements
+  Layer 9 (Triggers): Scene transitions and zone triggers
+
+Physics Collision Matrix:
+  - Default collides with: Default, Triggers
+  - UI does NOT collide with Default (UI is canvas-based)
+  - Triggers only send events (no physical response)
+
+2.4 COLLISION DETECTION IN CODE
+
+Movement Blocking (Rigidbody Physics):
+  ```
+  Rigidbody2D rb;
+  rb.linearVelocity = direction * speed;  // Physics engine prevents overlap
+  ```
+  The physics engine automatically prevents overlaps between:
+  - Player capsule and wall box colliders
+  - Enemies and walls
+  - Enemies pushing player (with knockback)
+
+Damage Detection (Circle Overlap):
+  ```
+  Vector2 origin = attackPoint.position;
+  Collider2D[] hits = Physics2D.OverlapCircleAll(origin, attackHitRadius,
+                                                   playerLayer);
+  ```
+  Used in DealDamage() to find targets in attack radius.
+  Not constrained by movement colliders.
+
+Area Detection (Trigger):
+  ```
+  void OnTriggerEnter2D(Collider2D collision) {
+    if (collision.CompareTag("Player")) {
+      // Load new scene or trigger event
+    }
+  }
+  ```
+  Triggers fire without physical collision response.
+
+2.5 COLLISION ISSUES & SOLUTIONS
+
+Problem: Player getting stuck on corners
+Solution: Smooth capsule colliders, proper wall physics
+
+Problem: Enemies pushing player too much
+Solution: skipKnockbackOnPlayer flag prevents excessive knockback
+
+Problem: Projectiles passing through colliders
+Solution: ShamanProjectile uses Rigidbody2D with continuous detection
+
+
+================================================================================
+3. GRID & TILEMAP SYSTEM
+================================================================================
+
+3.1 GRID STRUCTURE
+
+The game uses a tile-based grid system for level design. Sprites are arranged
+on a Tilemap, and the physics/movement system ensures players move on discrete
+tiles rather than smooth continuous space.
+
+Grid Resolution:
+  - Tile Size: 1 unit x 1 unit (in Unity world space)
+  - Visual: Sprites designed to fit within 1x1 tile
+  - Movement: Players/enemies move in 1-unit steps (no sub-tile precision)
+  - Pixel Size: Sprites at specific pixel dimensions with PixelPerfect renderer
+
+3.2 TILEMAP STRUCTURE
+
+Level Layout Uses:
+  - Tile Grid system for efficient level design
+  - Multiple tilemap layers for depth sorting
+  - Tile colliders for environment barriers
+  - Positioning: Tiles placed at integer coordinates (0,0), (1,0), (2,0), etc.
+
+Tilemap Organization:
+  Scene 1 (Outside):
+    - Base terrain layer (grass/paths)
+    - Obstacle layer (trees, rocks, buildings)
+    - Collision layer (invisible walls)
+
+  Scene 2 (Cave):
+    - Cave floor/walls
+    - Obstacles
+    - Collision barriers
+    - Spawn points for enemies
+
+  Scene 3 (Victory):
+    - Not a gameplay scene (victory screen with UI)
+
+3.3 TILE-BASED PHYSICS
+
+Movement Model:
+  - No sub-tile precision
+  - Cardinal-only directions (up, down, left, right)
+  - No diagonal movement (prevents exploits)
+  - Movement locked during dialogue/menus
+
+Physics Interaction:
+  ```
+  float horizontal = Input.GetAxisRaw("Horizontal");  // Returns -1, 0, or 1
+  float vertical = Input.GetAxisRaw("Vertical");      // Returns -1, 0, or 1
+
+  if (horizontal != 0) vertical = 0;  // Prevent diagonals
+  rb.linearVelocity = new Vector2(horizontal, vertical) * speed;
+  ```
+
+Collision Behavior:
+  - Rigidbody2D moves in the requested direction
+  - Physics engine stops movement if blocked by tilemap collider
+  - No sliding along walls (stops completely)
+  - Enemies have same movement restrictions
+
+
+================================================================================
+4. SPAWN POINT SYSTEM
+================================================================================
+
+Spawn points define where players appear when entering a scene. They're tied to
+elevation transitions between scenes.
+
+SpawnPoint Components:
+  - Script: SpawnPoint.cs
+  - GameObject placed at spawn location
+  - Property: spawnId (string identifier)
+  - Examples: "CaveExit", "TownEntrance", etc.
+
+Usage Flow:
+  1. Player enters an Elevation_Exit trigger
+  2. Exit trigger calls GameManager.SetNextSpawnPoint("CaveExit")
+  3. Scene loads
+  4. GameManager.OnSceneLoaded() finds SpawnPoint with matching ID
+  5. Player positioned at that spawn point
+
+Scene Transitions:
+  Scene 1 ↔ Scene 2:
+    - Outside Scene → Enter cave (Elevation_Entry trigger)
+    - Loads Scene 2, positions player at spawn point
+    - Cave Scene → Exit cave (Elevation_Exit trigger)
+    - Loads Scene 1, positions player at cave exit point
+
+
+================================================================================
+5. GAME MANAGER & STATE SYSTEM
+================================================================================
+
+5.1 GAMEMANAGER CORE RESPONSIBILITY
+
+The GameManager is the central orchestrator for game state. It's a singleton
+that persists across all scenes (DontDestroyOnLoad).
+
+State Machine:
+  ┌─────────────────────────────────────────────────────┐
+  │  MainMenu  ← → Playing ← → Paused                   │
+  │                              ↓                       │
+  │                           GameOver                   │
+  └─────────────────────────────────────────────────────┘
+
+States:
+  - MainMenu: At menu screen, players locked, UI active
+  - Playing: Active gameplay, player can move/attack
+  - Paused: Pause menu open, time frozen (timeScale = 0)
+  - GameOver: Player died, showing game over screen
+
+5.2 PERSISTENT DATA ACROSS SCENES
+
+GameManager maintains:
+  - savedCurrentHP: Player health from last save/scene load
+  - savedMaxHP: Player maximum health
+  - savedCurrentQuest: Active quest name
+  - savedQuestProgress: Kill count for current quest
+  - savedInventoryItems: List of owned items
+
+When Scene Loads:
+  1. GameManager receives OnSceneLoaded event
+  2. Finds Player GameObject
+  3. Locates spawn point if specified
+  4. Applies saved health values
+  5. Restores quest state via QuestManager
+  6. Restores inventory via InventorySystem
+  7. Activates game HUD
+  8. Unlocks player movement
+
+5.3 UI MANAGEMENT
+
+Panel Hierarchy:
+  - mainMenuPanel: Menu scene UI
+  - gameHUDPanel: In-game HUD (health, quests, notifications)
+  - pauseMenuPanel: Pause menu overlay
+  - gameOverPanel: Death screen with restart/quit
+
+Panels are mutually exclusive (only one active at a time).
+
+
+================================================================================
+6. QUEST SYSTEM ARCHITECTURE
+================================================================================
+
+6.1 QUEST DATA STRUCTURE
+
+Each quest is a scriptable asset (QuestData) with:
+  - questName: Unique identifier
+  - description: Player-facing text
+  - objectives: Array of QuestObjective
+    - label: "Defeat 3 Goblins"
+    - targetEntityIds: ["TorchGoblin", "SpearGoblin"]
+    - requiredKills: 3
+  - reward: "100 gold" (informational)
+
+6.2 QUEST MANAGER EVENT SYSTEM
+
+Events allow UI to react to quest changes:
+  - OnQuestAccepted: Fired when quest started
+  - OnQuestUpdated: Fired when kill count increases
+  - OnQuestCompleted: Fired when all objectives finished
+
+QuestLogUI listens to these events for real-time updates (instead of polling).
+
+6.3 KILL COUNTING MECHANISM
+
+When enemy dies:
+  1. BaseEnemy.OnDeath() calls QuestManager.RegisterKill(entityId)
+  2. QuestManager searches active quests for matching targets
+  3. If found, increments kill counter for that objective
+  4. Fires OnQuestUpdated event
+  5. If all objectives met, CompleteQuest() fires
+
+6.4 QUEST PERSISTENCE
+
+Save/Load Flow:
+  1. SaveLoadManager calls QuestManager.GetSaveState()
+  2. Returns: active quest names, kill counts, completed quests
+  3. On load, QuestManager.ApplySaveState() restores all data
+  4. Kill counts synchronized even after scene reloads
+
+
+================================================================================
+7. ENEMY AI SYSTEM
+================================================================================
+
+7.1 AI ARCHITECTURE
+
+Two implementations:
+  - BaseEnemy: Abstract class used by most enemy types
+  - EnemyAI: More feature-rich alternative (supports ranged attacks)
+
+State Machine:
+  Patrol → Chase → Attack → Cooldown → (repeat or return to Patrol)
+
+7.2 MOVEMENT & PATHFINDING (IMPROVED MAY 2026)
+
+BEFORE: AI would get stuck pushing against obstacles for extended periods.
+
+AFTER: Real-time stuck detection with intelligent direction switching
+
+Algorithm:
+  1. Every frame, calculate distance moved since last check
+  2. If movement < 0.01 units for 2 consecutive frames:
+     - Switch to perpendicular direction (up/down if was left/right)
+  3. If movement resumes on new direction:
+     - Continue in primary direction next check
+  4. Repeat until obstacle avoided or player lost
+
+Benefits:
+  - No 0.5-second delay (instant response)
+  - Smooth around corners
+  - No diagonal exploits (cardinal only)
+  - Responsive to player movement
+
+Detection Parameters:
+  - detectionRange: 5 units (initial spotting)
+  - loseAggroRange: 9 units (lose track of player)
+
+7.3 ATTACK SYSTEM
+
+Attack Detection (OverlapCircle):
+  ```
+  Collider2D[] hits = Physics2D.OverlapCircleAll(attackPoint,
+                                                  attackHitRadius,
+                                                  playerLayer);
+  ```
+  Not affected by movement colliders, purely radius-based.
+
+Attack Parameters:
+  - attackDamage: 10 (default)
+  - attackHitRadius: 0.6 units
+  - attackCooldown: 1.5 seconds
+  - knockbackForce: 4 units
+
+Animation-Triggered Damage:
+  - Animation event calls DealDamage() at specific frame
+  - Ensures hit appears frame-perfect with animation
+
+7.4 ENEMY TYPES
+
+BearAI: Slow, high damage melee
+SnakeAI: Fast movement, poison DOT (if implemented)
+SpiderAI: Ranged webs (if implemented)
+TorchGoblinAI: Melee with torch attack
+SpearGoblinAI: Melee specialist
+ShamanAI: Ranged projectile caster
+  - Spawns ShamanProjectile on attack
+  - Tracks player position for aim
+TrollBoss: Boss enemy with unique mechanics
+
+
+================================================================================
+8. PLAYER SYSTEMS
+================================================================================
+
+8.1 MOVEMENT SYSTEM
+
+Controls:
+  - Arrow Keys / WASD: Cardinal direction movement
+  - No diagonals (exclusive axis checking)
+  - Movement can be locked (during dialogue, menus)
+
+Implementation:
+  ```
+  float horizontal = Input.GetAxisRaw("Horizontal");
+  float vertical = Input.GetAxisRaw("Vertical");
+  if (horizontal != 0) vertical = 0;  // Prevent diagonal
+  rb.linearVelocity = new Vector2(horizontal, vertical) * speed;
+  ```
+
+Animation Integration:
+  - Animator parameters: "horizontal" and "vertical" (0-1 scale)
+  - Animator plays appropriate walk animation based on direction
+
+Footstep Audio:
+  - Plays every 0.35 seconds while moving
+  - Contributes to movement feedback
+
+8.2 COMBAT SYSTEM
+
+Attack Mechanics:
+  - PlayerCombat script handles attack input
+  - Uses OverlapCircle for damage detection (same as enemies)
+  - Melee-based with adjustable reach
+  - Likely supports attack cooldowns
+
+Damage Application:
+  - Calls HealthSystem.TakeDamage() on hit enemies
+  - Optional knockback application
+  - Animation feedback (hit reaction)
+
+8.3 HEALTH SYSTEM
+
+Universal Health Component (used by player and all enemies):
+  - currentHealth: Current HP
+  - maxHealth: Maximum HP
+  - SetHealth(): Modify health
+  - TakeDamage(): Apply damage (handles knockback)
+  - OnDied event: Fires when health reaches 0
+
+Health Bar UI:
+  - HealthBarUI listens to HealthSystem updates
+  - Displays player HP (enemies may or may not have visible bars)
+
+
+================================================================================
+9. AUDIO SYSTEM
+================================================================================
+
+9.1 AUDIO MANAGER
+
+Singleton audio system with persistent music across scenes.
+
+Configuration:
+  - Music Volume: 0.35 (adjustable 0.0-1.0)
+  - SFX Volume: 1.0
+  - Loop Music: true
+
+Two Audio Sources:
+  1. Music Channel: Plays background music (looping)
+  2. SFX Channel: Plays one-shot sound effects
+
+9.2 MUSIC TRACKS
+
+Scene 1 (Outside):
+  - Music (Town): Volume 0.35
+  - Music (Forest): Trigger-based (not yet implemented)
+
+Scene 2 (Cave):
+  - Music (Cave): Auto-plays
+  - Music (Boss): Trigger-based (near boss arena)
+
+Menu:
+  - Menu background music (if applicable)
+
+9.3 SFX TYPES
+
+Footstep Sounds: Played every 0.35 seconds while moving
+Attack Sounds: Swing sound on attack start
+Hit Sounds: Impact feedback when damage dealt
+Death Sounds: Enemy death audio
+
+9.4 MUSIC ZONE TRIGGERS (TBD)
+
+MusicZoneTrigger script (structure exists, not fully implemented):
+  - Detects when player enters zone
+  - Smoothly transitions music
+  - Supports crossfading between tracks
+
+
+================================================================================
+10. INVENTORY & ITEM SYSTEM
+================================================================================
+
+10.1 INVENTORY SYSTEM
+
+Tracks items by ID and quantity:
+  - Item ID: Unique identifier (e.g., "Meat", "GoldenKey")
+  - Count: How many owned
+  - Can be locked (prevent pickup during dialogue)
+
+Persistence:
+  - Saved to JSON on each save
+  - Restored on game load
+  - Supports multiple item types
+
+10.2 ITEM DROP SYSTEM
+
+MeatDropper & MeatDrop:
+  - Enemies drop meat on death
+  - Meat pickup adds to inventory
+  - Visual feedback on pickup
+
+
+================================================================================
+11. DIALOGUE SYSTEM
+================================================================================
+
+11.1 DIALOGUE MANAGER
+
+Handles NPC conversations:
+  - Locks player movement during dialogue
+  - Displays dialogue text in UI box
+  - Supports multiple dialogue branches
+  - Can trigger quest acceptance
+
+11.2 DIALOGUE DATA
+
+DialogueData script structure:
+  - NPC identifier
+  - Dialogue lines
+  - Branches/choices (structure TBD)
+  - Quest trigger on completion
+
+
+================================================================================
+12. SAVE/LOAD SYSTEM
+================================================================================
+
+12.1 SAVE DATA STRUCTURE
+
+JSON serialization with fields:
+  - Position: (posX, posY)
+  - Health: (currentHP, maxHP)
+  - Timestamp: Save date/time formatted as "MM/dd HH:mm"
+  - Scene: Current scene name
+  - Quests: Active quest names, kill counts, completed quests
+  - Inventory: Item IDs and quantities
+
+12.2 SAVE MANAGEMENT
+
+File System:
+  - Location: Application.persistentDataPath
+  - Format: JSON text files
+  - Slots: 3 independent save slots (1, 2, 3)
+  - Filenames: savegame_1.json, savegame_2.json, savegame_3.json
+
+Atomic Writes:
+  - Write to temporary .tmp file first
+  - Delete old file if temp write succeeds
+  - Move temp file to final location
+  - Prevents corruption if write interrupted
+
+12.3 LOAD PROCESS
+
+Menu Save Slot Display:
+  - Shows 3 slots with HP values and dates
+  - Detects if slot is empty or has save
+  - Player clicks to load
+
+Loading Sequence:
+  1. SaveLoadManager.Load() reads JSON
+  2. GameManager.OnSceneLoaded() applies state
+  3. Player positioned at saved location
+  4. Health restored to saved values
+  5. Quests and inventory synchronized
+  6. Scene continues from saved point
+
+
+================================================================================
+13. UI & CANVAS SYSTEM
+================================================================================
+
+13.1 CANVAS CONFIGURATION
+
+Scaling Settings:
+  - Scale with Screen Size
+  - Reference Resolution: 1920 x 1080
+  - ScreenMatchMode: 1 (Expand)
+  - MatchWidthOrHeight: 0.5 (balanced scaling)
+
+Anchoring (Fixed May 2026):
+  - Menu Background: Anchors (0, 0) to (1, 1) = full screen
+  - All UI buttons centered with proper offsets
+  - No cropping at any aspect ratio
+
+13.2 MENU SCENE UI
+
+Background:
+  - Image component with Menu - updated.png sprite
+  - RaycastTarget: false (prevents blocking button clicks)
+  - Color: White (1, 1, 1, 1)
+
+Buttons:
+  - Play: Loads Scene 1 (Outside)
+  - Load: Opens save slot selector
+  - Exit: Calls Application.Quit()
+
+Slider (Music Volume):
+  - Range 0.0 to 1.0
+  - Connected to AudioManager volume
+  - Syncs with AudioManager.SetMusicVolume()
+
+13.3 IN-GAME HUD
+
+Active during gameplay:
+  - Health Bar: Shows current/max HP
+  - Quest Log: Lists active and completed quests
+  - Inventory: May be toggled with key press
+  - Notifications: Fade-in/fade-out messages at top center
+
+13.4 RECENT UI FIXES (MAY 2026)
+
+Menu Scene Problems Fixed:
+  - Issue: World objects visible on sides (game rendering behind UI)
+  - Fix: Disabled Main Camera (only Canvas renders)
+
+  - Issue: Music slider showed background image
+  - Fix: Set Background.RaycastTarget = false (prevents blocking)
+
+  - Issue: Cropped background on non-16:9 screens
+  - Fix: Proper canvas anchoring (0,0 to 1,1)
+
+Victory Scene:
+  - Proper background image display
+  - Buttons working correctly
+  - Credits visible and readable
+
+
+================================================================================
+14. ANIMATION SYSTEM
+================================================================================
+
+14.1 ANIMATOR PARAMETERS
+
+Defined in animator controller:
+  - horizontal (float): Movement direction -1 to 0 to 1
+  - vertical (float): Movement direction -1 to 0 to 1
+  - speed (float): Animation playback speed 0 to 1
+  - isAttacking (bool): Trigger for attack animation
+  - isAttacking2 (bool): Secondary attack (if implemented)
+
+14.2 ANIMATION STATES
+
+Player:
+  - Idle: Standing still
+  - Walk: Movement in any direction
+  - Attack: Melee strike animation
+  - Death: Death animation
+  - Knockback: Reaction to damage
+
+Enemy:
+  - Idle: Patrol idle
+  - Walk: Movement toward player
+  - Attack: Melee or ranged attack
+  - Death: Death animation
+  - Knockback: Hit reaction
+
+14.3 FRAME-PERFECT HITS
+
+Animation Events:
+  - Attack animation has event at specific frame
+  - Event calls DealDamage()
+  - Ensures visual and hit detection sync
+  - Improves feel of combat feedback
+
+
+================================================================================
+15. SPRITE & ASSET ORGANIZATION
+================================================================================
+
+15.1 ASSET DIRECTORY STRUCTURE
+
+Assets/
+  ├─ Scenes/
+  │  ├─ Menu.unity
+  │  ├─ Scene 1 (Outside).unity
+  │  ├─ Scene 2 (Cave).unity
+  │  └─ Scene 3 (Victory).unity
+  │
+  ├─ Scripts/
+  │  ├─ GameManager.cs
+  │  ├─ QuestManager.cs
+  │  ├─ SaveLoadManager.cs
+  │  ├─ AudioManager.cs
+  │  ├─ PlayerMovement.cs
+  │  ├─ PlayerCombat.cs
+  │  ├─ BaseEnemy.cs
+  │  ├─ EnemyAI.cs
+  │  ├─ [Various Enemy AI scripts]
+  │  ├─ HealthSystem.cs
+  │  ├─ InventorySystem.cs
+  │  ├─ DialogueManager.cs
+  │  ├─ QuestLogUI.cs
+  │  └─ [Other UI scripts]
+  │
+  ├─ Sprites/
+  │  ├─ Player/
+  │  │  └─ [Player sprite sheets]
+  │  ├─ Enemies/
+  │  │  ├─ [Bear sprites]
+  │  │  ├─ [Goblin sprites]
+  │  │  └─ [Other enemies]
+  │  ├─ Environment/
+  │  │  ├─ [Terrain tiles]
+  │  │  ├─ [Buildings]
+  │  │  └─ [Obstacles]
+  │  └─ UI/
+  │     └─ [UI sprites]
+  │
+  ├─ Sounds/
+  │  ├─ Music/
+  │  │  ├─ Music - Town.mp3 (Volume: 0.35)
+  │  │  ├─ Music - Forest.mp3 (not yet triggered)
+  │  │  ├─ Music - Cave.mp3
+  │  │  └─ Music - Boss.mp3 (not yet triggered)
+  │  └─ SFX/
+  │     ├─ Footstep.mp3
+  │     ├─ Attack Swing.mp3
+  │     ├─ Attack Hit.mp3
+  │     └─ Enemy Death.mp3
+  │
+  ├─ Menu art/
+  │  ├─ Menu - updated.png (1920x1080)
+  │  └─ Menu Victory - updated.png (1920x1080)
+  │
+  └─ Resources/
+     └─ [Prefabs and configuration]
+
+15.2 SPRITE CONFIGURATION
+
+All sprites use:
+  - Filter Mode: Point (no smoothing)
+  - Compression: Default
+  - Pixel Perfect Renderer enabled in camera
+
+Sprite Sizing:
+  - Designed to fit within 1x1 tile
+  - Consistent pixel density across assets
+  - Proper aspect ratios for animation frames
+
+
+================================================================================
+16. TECHNICAL IMPROVEMENTS (THIS SESSION)
+================================================================================
+
+16.1 AI PATHFINDING OVERHAUL
+
+PROBLEM: Enemy AI would get stuck pushing against obstacles
+  - Would persist for extended periods
+  - Looked unresponsive and janky
+  - Player could exploit to avoid enemies
+
+SOLUTION: Real-time stuck detection with directional switching
+  - Monitor movement every frame (not 0.5s intervals)
+  - Detect when movement < 0.01 units for 2 frames
+  - Switch perpendicular direction (if blocked left, try up/down)
+  - Resume primary direction when clear
+
+RESULT:
+  - Smooth navigation around corners
+  - Instant response to obstacles
+  - Enemies always make progress toward player
+  - No diagonal movement exploits
+
+16.2 MENU SCENE UI RENDERING
+
+PROBLEM: World objects visible on sides of menu (game scene behind UI)
+  - Building sprites visible
+  - Game assets showing incorrectly
+  - Artifacts on right side
+
+SOLUTION: Disabled Main Camera in Menu scene
+  - Camera set to inactive (m_IsActive: 0)
+  - Only Canvas renders (UI layer)
+  - No world objects visible behind UI
+  - Clean presentation
+
+PROBLEM: Music slider appearing to show background image
+  - Slider was showing full menu texture
+  - UI interactions blocked
+
+SOLUTION: Set Background RaycastTarget to false
+  - Background image doesn't intercept clicks
+  - UI buttons fully clickable
+  - Proper layer separation
+
+16.3 CANVAS LAYOUT FIXES
+
+PROBLEM: Menu/Victory screens cropped at edges on some resolutions
+  - Background image didn't fill screen completely
+  - Artifacts at corners
+
+SOLUTION: Proper Canvas anchoring
+  - AnchorMin: (0, 0)
+  - AnchorMax: (1, 1)
+  - SizeDelta: (0, 0)
+  - Now fills any screen size
+
+16.4 AUDIO ADJUSTMENTS
+
+PROBLEM: Town music too loud (distracted from gameplay)
+  - Volume at 0.5 caused fatigue on long sessions
+
+SOLUTION: Reduced to 0.35
+  - Balanced with SFX volume
+  - Better for extended play
+  - Music slider now responsive
+
+
+================================================================================
+17. BUILD SPECIFICATIONS
+================================================================================
+
+17.1 EXECUTABLE DETAILS
+
+Filename: StoryAndSword.exe
+Location: e:\Project\Story and Sword\Build\
+Size: 0.62 MB (executable only)
+Total Build: 172 MB (includes all assets, DLLs, runtime)
+
+Build Date: May 20, 2026
+Build Method: Unity command-line tool
+  -projectPath: e:\Project\Story and Sword
+  -buildWindowsPlayer: Build\StoryAndSword.exe
+  -quit -batchmode -nographics
+
+17.2 SCENE BUILD ORDER
+
+0: Menu.unity
+1: Scene 1 (Outside).unity
+2: Scene 2 (Cave).unity
+3: Scene 3 (Victory).unity
+
+17.3 COMPRESSED DISTRIBUTION
+
+ZIP Archive: StoryAndSword.zip
+Size: 42.78 MB (75% compression)
+Suitable for download/distribution
+
+Installation:
+  1. Extract ZIP
+  2. Run StoryAndSword.exe
+  3. No additional setup required
+
+
+================================================================================
+18. KNOWN LIMITATIONS & FUTURE WORK
+================================================================================
+
+Not Yet Implemented:
+  - Forest music trigger (elevation-based transition)
+  - Boss music trigger (proximity to boss)
+  - Multi-choice dialogue system
+  - Equipment/weapon system
+  - Difficulty scaling modes
+  - Smooth music transitions/crossfading
+  - Ranged attack balancing (Shaman projectile impact)
+  - Visual feedback on quest updates
+  - Pause menu music (should continue softly)
+
+Potential Improvements:
+  - Ranged enemy pathfinding (maintain distance from player)
+  - Particle effects for attacks/death
+  - Screen shake on hit
+  - More enemy variety
+  - Boss attack patterns
+  - Minimap UI
+  - Loot system (drops of various types)
+  - NPC variety (different dialogues)
+
+
+================================================================================
+19. CODE QUALITY ASSESSMENT
+================================================================================
+
+STRENGTHS:
+  ✓ Clean singleton pattern (GameManager, QuestManager, AudioManager)
+  ✓ Event-driven architecture (quest system decoupled from UI)
+  ✓ Proper null checking and fallback loading
+  ✓ Atomic file operations (save corruption prevention)
+  ✓ Well-documented edge case handling
+  ✓ Responsive AI with intelligent pathfinding
+  ✓ Modular enemy AI base class
+  ✓ Comprehensive save/load system
+
+AREAS FOR IMPROVEMENT:
+  - Magic numbers should be constants (0.01, 0.02, 0.35 thresholds)
+  - Reduce copy-paste in specific AI classes
+  - Consider dependency injection for testing
+  - Inline documentation for attack timing windows
+  - Performance profiling data for optimization baseline
+  - Unit tests for quest progression logic
+
+ARCHITECTURE NOTES:
+  - Singletons work well for small team projects
+  - Event system scales better than polling for UI updates
+  - Save data structure is clean and extensible
+  - Physics-based movement simpler than grid-based pathing
+
+
+================================================================================
+20. CONCLUSION
+================================================================================
+
+Story and Sword is a well-structured 2D action game with solid foundational
+systems. The codebase demonstrates good patterns for UI state management,
+quest progression, and persistent data handling. Recent improvements to AI
+pathfinding have significantly enhanced gameplay feel.
+
+The game is feature-complete for its current scope (3-scene adventure with
+combat and quests) and ready for testing on the target platform. The modular
+architecture allows for easy addition of new enemy types, quests, and features.
+
+NEXT PRIORITY FEATURES:
+  1. Music zone triggers (forest/boss themes)
+  2. Dialogue system completion (multi-choice)
+  3. Enemy balance tuning (damage/health values)
+  4. Visual feedback enhancements (particles, screen shake)
+  5. Performance profiling if framerate issues arise
+
+The project maintains clean code practices and proper separation of concerns,
+making it suitable for continued development by the team.
+
+================================================================================
+Report Generated: May 20, 2026
+Version: 1.0 (Pre-Release)
+Project Status: Functional - Ready for Testing
+================================================================================

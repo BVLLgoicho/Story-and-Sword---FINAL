@@ -83,6 +83,10 @@ public class EnemyAI : MonoBehaviour
     private bool isAttacking;
     private bool playerSpotted = false;
     private int currentAttack = 1;
+    private Vector2 lastFramePosition;
+    private Vector2 currentMoveDirection = Vector2.right;
+    private int stuckFrameCount;
+    private float stuckThreshold = 0.01f;
 
     void Reset()
     {
@@ -298,13 +302,34 @@ public class EnemyAI : MonoBehaviour
             // Face the player while waiting
             Vector2 toPlayer = (Vector2)player.position - (Vector2)transform.position;
             FlipSprite(toPlayer.x);
+            stuckFrameCount = 0;
             return;
         }
 
-        Vector2 delta = (Vector2)player.position - (Vector2)transform.position;
-        Vector2 dir = GetAxisAlignedDirection(delta);
-        rb.linearVelocity = dir * moveSpeed;
-        FlipSprite(dir.x);
+        Vector2 toPlayer2 = (Vector2)player.position - (Vector2)transform.position;
+        Vector2 primaryDir = GetAxisAlignedDirection(toPlayer2);
+        Vector2 secondaryDir = GetSecondaryDirection(primaryDir);
+
+        float distMoved = Vector2.Distance((Vector2)transform.position, lastFramePosition);
+
+        if (distMoved < stuckThreshold)
+        {
+            stuckFrameCount++;
+            if (stuckFrameCount >= 2)
+            {
+                currentMoveDirection = secondaryDir;
+                stuckFrameCount = 0;
+            }
+        }
+        else
+        {
+            currentMoveDirection = primaryDir;
+            stuckFrameCount = 0;
+        }
+
+        lastFramePosition = transform.position;
+        rb.linearVelocity = currentMoveDirection * moveSpeed;
+        FlipSprite(currentMoveDirection.x);
         UpdateAnimSpeed(rb.linearVelocity.magnitude);
     }
 
@@ -455,6 +480,15 @@ public class EnemyAI : MonoBehaviour
             return new Vector2(Mathf.Sign(x), 0);
         else
             return new Vector2(0, Mathf.Sign(y));
+    }
+
+    Vector2 GetSecondaryDirection(Vector2 primaryDir)
+    {
+        Vector2 toPlayer = (Vector2)player.position - (Vector2)transform.position;
+        if (Mathf.Abs(primaryDir.x) > 0.5f)
+            return toPlayer.y > 0 ? Vector2.up : Vector2.down;
+        else
+            return toPlayer.x > 0 ? Vector2.right : Vector2.left;
     }
 
     void OnDrawGizmosSelected()
