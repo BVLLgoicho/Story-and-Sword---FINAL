@@ -8445,7 +8445,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: ff64f77f91313f7499c900a79a070388, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.799844
+      value: 1.7179512
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: ff64f77f91313f7499c900a79a070388, type: 3}
       propertyPath: m_LocalPosition.x
@@ -13496,7 +13496,7 @@ Tilemap:
       - {fileID: 6390647827179591045, guid: 9bcf4aa049963b54d8b95cfefaee8752, type: 3}
       - {fileID: -5304205338187861626, guid: 9bcf4aa049963b54d8b95cfefaee8752, type: 3}
       - {fileID: 65037300474577770, guid: 9bcf4aa049963b54d8b95cfefaee8752, type: 3}
-      m_AnimationSpeed: 5.0000005
+      m_AnimationSpeed: 5
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 26, y: -25, z: 0}
@@ -13611,7 +13611,7 @@ Tilemap:
       - {fileID: -6725503714359783815, guid: 3a24a0819d1e69b4b8a9609504aef0d7, type: 3}
       - {fileID: 4898973042930983391, guid: 3a24a0819d1e69b4b8a9609504aef0d7, type: 3}
       - {fileID: -3206363201524365965, guid: 3a24a0819d1e69b4b8a9609504aef0d7, type: 3}
-      m_AnimationSpeed: 5
+      m_AnimationSpeed: 5.0000005
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -4, y: -15, z: 0}
@@ -18388,7 +18388,7 @@ Tilemap:
       - {fileID: 904350485016602224, guid: 3f5e2d743a214834db6422cd66fffe48, type: 3}
       - {fileID: -4948932673465465217, guid: 260736a260348ad40a6a4a77dc2d66c1, type: 3}
       - {fileID: -6078314371487294144, guid: 0adcf53ddf9845b46a10a64462a5051a, type: 3}
-      m_AnimationSpeed: 5
+      m_AnimationSpeed: 5.0000005
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 19, y: -36, z: 0}
@@ -94566,7 +94566,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: ff64f77f91313f7499c900a79a070388, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.8133247
+      value: 1.7346264
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: ff64f77f91313f7499c900a79a070388, type: 3}
       propertyPath: m_LocalPosition.x
@@ -113785,6 +113785,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3518949083894774273, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 3518949083894774273, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 3527721763491388324, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -113829,6 +113837,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4126141083730184992, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 4126141083730184992, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 4558401382042218492, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -113849,6 +113865,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4955179112335986653, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 4955179112335986653, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 5661364930036572319, guid: bb39efbb67e83c841b59e2f19f1fc9f1, type: 3}
       propertyPath: m_Name
       value: MenuCanvas
